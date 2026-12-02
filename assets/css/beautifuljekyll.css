@@ -142,24 +142,35 @@ img {
   padding-bottom: 0;
 }
 
-/* Align the site title with the left edge of the page text
-   (matches .container-md + the col-lg-10/offset-lg-1 grid in _layouts/page.html) */
+/* Align the site title with the left edge of the page text, and the nav links
+   with the right edge of the home page picture
+   (matches .container-md + the col-lg-10/offset-lg-1 grid in _layouts/page.html;
+   the picture floats right with a 30px margin, see floatingpicture.css) */
 .navbar-custom {
   padding-left: 15px;
+  padding-right: 15px;
 }
 @media (min-width: 768px) {
   .navbar-custom {
     padding-left: calc((100% - 720px) / 2 + 15px);
+    padding-right: calc((100% - 720px) / 2 + 15px);
+  }
+}
+@media (min-width: 769px) {
+  .navbar-custom {
+    padding-right: calc((100% - 720px) / 2 + 45px);
   }
 }
 @media (min-width: 992px) {
   .navbar-custom {
     padding-left: calc((100% - 960px) / 2 + 95px);
+    padding-right: calc((100% - 960px) / 2 + 125px);
   }
 }
 @media (min-width: 1200px) {
   .navbar-custom {
     padding-left: calc((100% - 1140px) / 2 + 110px);
+    padding-right: calc((100% - 1140px) / 2 + 140px);
   }
 }
 
