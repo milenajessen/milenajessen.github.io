@@ -142,6 +142,27 @@ img {
   padding-bottom: 0;
 }
 
+/* Align the site title with the left edge of the page text
+   (matches .container-md + the col-lg-10/offset-lg-1 grid in _layouts/page.html) */
+.navbar-custom {
+  padding-left: 15px;
+}
+@media (min-width: 768px) {
+  .navbar-custom {
+    padding-left: calc((100% - 720px) / 2 + 15px);
+  }
+}
+@media (min-width: 992px) {
+  .navbar-custom {
+    padding-left: calc((100% - 960px) / 2 + 95px);
+  }
+}
+@media (min-width: 1200px) {
+  .navbar-custom {
+    padding-left: calc((100% - 1140px) / 2 + 110px);
+  }
+}
+
 .navbar-custom .navbar-brand {
   line-height: 1.5;
   padding-top: 0.625rem;
