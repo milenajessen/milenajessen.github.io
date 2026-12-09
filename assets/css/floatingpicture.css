@@ -1,7 +1,16 @@
+/* Home page intro: picture on the right, text vertically centred next to it */
 @media screen and (min-width: 769px) {
+  .intro {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+  .intro-text {
+    flex: 1;
+  }
   #picture {
-    float: right;    
-    margin: 0px 30px 30px 30px;
+    flex: none;
+    margin: 0px 30px 0px 30px;
   }
 }
 
